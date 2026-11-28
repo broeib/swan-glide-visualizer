@@ -1,0 +1,19 @@
+{
+  "title": "Slow Motion Love (in C)",
+  "mood": "smooth-rnb",
+  "key": "C",
+  "bpm": 70,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Cmaj9",
+    "Fm9",
+    "Bb13",
+    "Cmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-28T17:20:50.833Z"
+}

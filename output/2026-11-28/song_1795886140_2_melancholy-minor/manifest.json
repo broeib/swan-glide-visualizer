@@ -1,0 +1,19 @@
+{
+  "title": "Midnight Reverie (in C)",
+  "mood": "melancholy-minor",
+  "key": "C",
+  "bpm": 66,
+  "instrument": "piano",
+  "theme": "dark",
+  "chordNames": [
+    "Cm9",
+    "Abmaj7",
+    "Dm7b5",
+    "G7(b13)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-28T17:16:16.777Z"
+}
