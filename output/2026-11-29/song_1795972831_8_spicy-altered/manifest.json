@@ -1,0 +1,22 @@
+{
+  "title": "Altered Smoke (in Bb)",
+  "mood": "spicy-altered",
+  "key": "Bb",
+  "bpm": 64,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Bbmaj9",
+    "A7(#9)",
+    "Dm9",
+    "Cm9",
+    "F13",
+    "Bbmaj7(#11)",
+    "A7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-29T17:21:37.938Z"
+}

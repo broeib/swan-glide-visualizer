@@ -1,0 +1,19 @@
+{
+  "title": "Paper Lanterns (in C)",
+  "mood": "melancholy-minor",
+  "key": "C",
+  "bpm": 66,
+  "instrument": "guitar",
+  "theme": "dark",
+  "chordNames": [
+    "Cm9",
+    "Abmaj7",
+    "Dm7b5",
+    "G7(b13)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-29T17:20:31.793Z"
+}

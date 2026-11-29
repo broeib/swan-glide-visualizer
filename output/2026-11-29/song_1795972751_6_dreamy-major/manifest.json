@@ -1,0 +1,19 @@
+{
+  "title": "Sunlit Waves (in Db)",
+  "mood": "dreamy-major",
+  "key": "Db",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "Dbmaj9",
+    "Gbmaj7(#11)",
+    "Fm7",
+    "Bbm9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-29T17:19:52.642Z"
+}
