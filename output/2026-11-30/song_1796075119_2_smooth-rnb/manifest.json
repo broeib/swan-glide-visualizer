@@ -1,0 +1,19 @@
+{
+  "title": "Warm Rhodes Breeze (in G)",
+  "mood": "smooth-rnb",
+  "key": "G",
+  "bpm": 72,
+  "instrument": "piano",
+  "theme": "dark",
+  "chordNames": [
+    "Am9",
+    "D13",
+    "Gmaj9",
+    "E7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-30T21:45:52.187Z"
+}

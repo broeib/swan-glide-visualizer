@@ -1,0 +1,19 @@
+{
+  "title": "Neon Midnight (in Bb)",
+  "mood": "spicy-altered",
+  "key": "Bb",
+  "bpm": 66,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Bbmaj9",
+    "Db7(#9)",
+    "Cm9",
+    "B7(b13)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-30T21:49:39.025Z"
+}

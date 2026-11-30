@@ -1,0 +1,20 @@
+{
+  "title": "Celestial Drift (in F)",
+  "mood": "dreamy-major",
+  "key": "F",
+  "bpm": 67,
+  "instrument": "guitar",
+  "theme": "cream",
+  "chordNames": [
+    "Fmaj9",
+    "Gm9",
+    "C13",
+    "Am7",
+    "Bbmaj7(#11)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-11-30T21:47:52.080Z"
+}
