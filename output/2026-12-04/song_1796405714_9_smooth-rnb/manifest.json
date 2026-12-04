@@ -1,0 +1,21 @@
+{
+  "title": "Slow Motion Love (in Ab)",
+  "mood": "smooth-rnb",
+  "key": "Ab",
+  "bpm": 69,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Abmaj9",
+    "Bmaj9",
+    "Bbm9",
+    "Eb13",
+    "Dbm9",
+    "Abmaj9"
+  ],
+  "totalBeats": 20,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-04T17:35:48.528Z"
+}

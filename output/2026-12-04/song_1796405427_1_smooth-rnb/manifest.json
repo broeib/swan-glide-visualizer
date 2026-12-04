@@ -1,0 +1,19 @@
+{
+  "title": "Smooth Glide (in Bb)",
+  "mood": "smooth-rnb",
+  "key": "Bb",
+  "bpm": 70,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Bbmaj9",
+    "Ebm9",
+    "Ab13",
+    "Bbmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-04T17:30:54.272Z"
+}

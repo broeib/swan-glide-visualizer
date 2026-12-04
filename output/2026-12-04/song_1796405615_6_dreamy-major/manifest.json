@@ -1,0 +1,19 @@
+{
+  "title": "Sunlit Waves (in F)",
+  "mood": "dreamy-major",
+  "key": "F",
+  "bpm": 68,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "F6/9",
+    "Bbmaj7(#11)",
+    "Ebmaj9",
+    "Fmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-04T17:34:02.961Z"
+}
