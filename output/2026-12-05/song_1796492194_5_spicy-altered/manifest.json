@@ -1,0 +1,22 @@
+{
+  "title": "After Hours Jazz (in F)",
+  "mood": "spicy-altered",
+  "key": "F",
+  "bpm": 64,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Fmaj9",
+    "E7(#9)",
+    "Am9",
+    "Gm9",
+    "C13",
+    "Fmaj7(#11)",
+    "E7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-05T17:37:23.609Z"
+}

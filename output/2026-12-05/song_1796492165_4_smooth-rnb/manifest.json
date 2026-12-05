@@ -1,0 +1,19 @@
+{
+  "title": "Smooth Glide (in C)",
+  "mood": "smooth-rnb",
+  "key": "C",
+  "bpm": 72,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Dm9",
+    "G13",
+    "Cmaj9",
+    "A7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-05T17:36:34.735Z"
+}

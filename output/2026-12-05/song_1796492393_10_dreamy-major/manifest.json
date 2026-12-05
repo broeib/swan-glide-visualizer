@@ -1,0 +1,21 @@
+{
+  "title": "Velvet Horizon (in G)",
+  "mood": "dreamy-major",
+  "key": "G",
+  "bpm": 64,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "Gmaj9",
+    "Cmaj7(#11)",
+    "Bm9",
+    "Em9",
+    "Am9",
+    "D13"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-05T17:40:44.851Z"
+}

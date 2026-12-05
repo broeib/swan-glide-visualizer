@@ -1,0 +1,21 @@
+{
+  "title": "Paper Lanterns (in Eb)",
+  "mood": "melancholy-minor",
+  "key": "Eb",
+  "bpm": 64,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Ebm11",
+    "Abm9",
+    "Db13",
+    "Gbmaj9",
+    "Fm7b5",
+    "Bb7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-05T17:38:14.203Z"
+}
