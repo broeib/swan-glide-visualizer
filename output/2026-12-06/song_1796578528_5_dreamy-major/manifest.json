@@ -1,0 +1,19 @@
+{
+  "title": "Golden Hour Glow (in F)",
+  "mood": "dreamy-major",
+  "key": "F",
+  "bpm": 65,
+  "instrument": "guitar",
+  "theme": "pastel",
+  "chordNames": [
+    "Fmaj9",
+    "Bbmaj7(#11)",
+    "Am7",
+    "Dm9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-06T17:36:10.180Z"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Paper Lanterns (in Ab)",
+  "mood": "melancholy-minor",
+  "key": "Ab",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "sunset",
+  "chordNames": [
+    "Abm9",
+    "Abmin-maj7",
+    "Abm7",
+    "Dbm9",
+    "Bbm7b5",
+    "Eb7(b13)",
+    "Abm11"
+  ],
+  "totalBeats": 20,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-06T17:40:49.029Z"
+}
