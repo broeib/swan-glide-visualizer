@@ -1,0 +1,19 @@
+{
+  "title": "Warm Rhodes Breeze (in Bb)",
+  "mood": "smooth-rnb",
+  "key": "Bb",
+  "bpm": 72,
+  "instrument": "guitar",
+  "theme": "dark",
+  "chordNames": [
+    "Cm9",
+    "F13",
+    "Bbmaj9",
+    "G7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-07T22:17:02.826Z"
+}
