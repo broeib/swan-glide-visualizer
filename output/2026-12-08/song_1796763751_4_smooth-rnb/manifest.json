@@ -1,0 +1,19 @@
+{
+  "title": "Warm Rhodes Breeze (in C)",
+  "mood": "smooth-rnb",
+  "key": "C",
+  "bpm": 70,
+  "instrument": "piano",
+  "theme": "sunset",
+  "chordNames": [
+    "Cmaj9",
+    "Fm9",
+    "Bb13",
+    "Cmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-08T21:03:12.686Z"
+}
