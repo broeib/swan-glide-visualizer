@@ -1,0 +1,20 @@
+{
+  "title": "Tritone Whispers (in Db)",
+  "mood": "spicy-altered",
+  "key": "Db",
+  "bpm": 68,
+  "instrument": "guitar",
+  "theme": "pastel",
+  "chordNames": [
+    "Ebm9",
+    "D7(#9)",
+    "Dbmaj9",
+    "Bb7(b13)",
+    "E7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-09T23:47:18.513Z"
+}

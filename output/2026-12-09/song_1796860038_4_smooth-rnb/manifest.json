@@ -1,0 +1,19 @@
+{
+  "title": "Silk & Honey (in F)",
+  "mood": "smooth-rnb",
+  "key": "F",
+  "bpm": 72,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Gm9",
+    "C13",
+    "Fmaj9",
+    "D7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-09T23:47:43.360Z"
+}
