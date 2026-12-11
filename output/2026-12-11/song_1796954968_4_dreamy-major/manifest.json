@@ -1,0 +1,19 @@
+{
+  "title": "Morning Silk (in Db)",
+  "mood": "dreamy-major",
+  "key": "Db",
+  "bpm": 68,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "Db6/9",
+    "Gbmaj7(#11)",
+    "Bmaj9",
+    "Dbmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-11T02:10:03.221Z"
+}

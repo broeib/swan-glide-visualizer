@@ -1,0 +1,21 @@
+{
+  "title": "Midnight Reverie (in F)",
+  "mood": "melancholy-minor",
+  "key": "F",
+  "bpm": 64,
+  "instrument": "guitar",
+  "theme": "dark",
+  "chordNames": [
+    "Fm11",
+    "Bbm9",
+    "Eb13",
+    "Abmaj9",
+    "Gm7b5",
+    "C7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-11T02:12:06.582Z"
+}

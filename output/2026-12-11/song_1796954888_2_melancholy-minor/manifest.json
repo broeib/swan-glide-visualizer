@@ -1,0 +1,22 @@
+{
+  "title": "Autumn Raindrops (in Ab)",
+  "mood": "melancholy-minor",
+  "key": "Ab",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Abm9",
+    "Abmin-maj7",
+    "Abm7",
+    "Dbm9",
+    "Bbm7b5",
+    "Eb7(b13)",
+    "Abm11"
+  ],
+  "totalBeats": 20,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-11T02:08:54.979Z"
+}

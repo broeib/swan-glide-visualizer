@@ -1,0 +1,20 @@
+{
+  "title": "Slow Motion Love (in Bb)",
+  "mood": "smooth-rnb",
+  "key": "Bb",
+  "bpm": 73,
+  "instrument": "guitar",
+  "theme": "cream",
+  "chordNames": [
+    "Bbmaj9",
+    "Ebm11",
+    "Ab13",
+    "Cm9",
+    "F7(b13)"
+  ],
+  "totalBeats": 18,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-11T02:10:37.447Z"
+}
