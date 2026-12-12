@@ -1,0 +1,20 @@
+{
+  "title": "Slow Motion Love (in Eb)",
+  "mood": "smooth-rnb",
+  "key": "Eb",
+  "bpm": 73,
+  "instrument": "piano",
+  "theme": "sunset",
+  "chordNames": [
+    "Ebmaj9",
+    "Abm11",
+    "Db13",
+    "Fm9",
+    "Bb7(b13)"
+  ],
+  "totalBeats": 18,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-12T02:02:18.635Z"
+}

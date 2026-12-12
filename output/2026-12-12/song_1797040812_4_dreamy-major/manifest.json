@@ -1,0 +1,19 @@
+{
+  "title": "Celestial Drift (in Bb)",
+  "mood": "dreamy-major",
+  "key": "Bb",
+  "bpm": 68,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Bb6/9",
+    "Ebmaj7(#11)",
+    "Abmaj9",
+    "Bbmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-12T02:00:47.615Z"
+}
