@@ -1,0 +1,22 @@
+{
+  "title": "Midnight Reverie (in Bb)",
+  "mood": "melancholy-minor",
+  "key": "Bb",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Bbm9",
+    "Bbmin-maj7",
+    "Bbm7",
+    "Ebm9",
+    "Cm7b5",
+    "F7(b13)",
+    "Bbm11"
+  ],
+  "totalBeats": 20,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-13T00:44:13.034Z"
+}

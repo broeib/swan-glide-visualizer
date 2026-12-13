@@ -1,0 +1,21 @@
+{
+  "title": "Distant Blue (in G)",
+  "mood": "melancholy-minor",
+  "key": "G",
+  "bpm": 64,
+  "instrument": "guitar",
+  "theme": "cream",
+  "chordNames": [
+    "Gm11",
+    "Cm9",
+    "F13",
+    "A#maj9",
+    "Am7b5",
+    "D7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-13T00:47:11.945Z"
+}

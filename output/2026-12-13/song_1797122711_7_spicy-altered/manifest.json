@@ -1,0 +1,23 @@
+{
+  "title": "Altered Smoke (in Eb)",
+  "mood": "spicy-altered",
+  "key": "Eb",
+  "bpm": 70,
+  "instrument": "guitar",
+  "theme": "sunset",
+  "chordNames": [
+    "Ebmaj9",
+    "Gb7(#9)",
+    "Fm9",
+    "Bb7(#9)",
+    "Gm9",
+    "C7(b13)",
+    "Fm9",
+    "E7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-13T00:45:50.472Z"
+}
