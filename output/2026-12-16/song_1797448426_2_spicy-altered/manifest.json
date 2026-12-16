@@ -1,0 +1,23 @@
+{
+  "title": "After Hours Jazz (in G)",
+  "mood": "spicy-altered",
+  "key": "G",
+  "bpm": 70,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "Gmaj9",
+    "A#7(#9)",
+    "Am9",
+    "D7(#9)",
+    "Bm9",
+    "E7(b13)",
+    "Am9",
+    "G#7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-16T19:14:38.130Z"
+}

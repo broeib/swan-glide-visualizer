@@ -1,0 +1,21 @@
+{
+  "title": "Lydian Shimmer (in Bb)",
+  "mood": "dreamy-major",
+  "key": "Bb",
+  "bpm": 64,
+  "instrument": "piano",
+  "theme": "dark",
+  "chordNames": [
+    "Bbmaj9",
+    "Ebmaj7(#11)",
+    "Dm9",
+    "Gm9",
+    "Cm9",
+    "F13"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-16T19:16:10.821Z"
+}

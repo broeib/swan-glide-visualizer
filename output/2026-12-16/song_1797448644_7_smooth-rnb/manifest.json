@@ -1,0 +1,19 @@
+{
+  "title": "Sunday Sunset (in Eb)",
+  "mood": "smooth-rnb",
+  "key": "Eb",
+  "bpm": 70,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Ebmaj9",
+    "Abm9",
+    "Db13",
+    "Ebmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-16T19:17:56.727Z"
+}
