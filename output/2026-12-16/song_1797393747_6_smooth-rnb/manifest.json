@@ -1,0 +1,19 @@
+{
+  "title": "Late Night Call (in Db)",
+  "mood": "smooth-rnb",
+  "key": "Db",
+  "bpm": 72,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Ebm9",
+    "Ab13",
+    "Dbmaj9",
+    "Bb7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-16T04:02:54.783Z"
+}
