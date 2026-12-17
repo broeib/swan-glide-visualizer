@@ -1,0 +1,19 @@
+{
+  "title": "Slow Motion Love (in F)",
+  "mood": "smooth-rnb",
+  "key": "F",
+  "bpm": 70,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "Fmaj9",
+    "Bbm9",
+    "Eb13",
+    "Fmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-17T15:35:03.640Z"
+}

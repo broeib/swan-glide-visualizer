@@ -1,0 +1,23 @@
+{
+  "title": "Tritone Whispers (in C)",
+  "mood": "spicy-altered",
+  "key": "C",
+  "bpm": 70,
+  "instrument": "guitar",
+  "theme": "sunset",
+  "chordNames": [
+    "Cmaj9",
+    "Eb7(#9)",
+    "Dm9",
+    "G7(#9)",
+    "Em9",
+    "A7(b13)",
+    "Dm9",
+    "Db7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-17T15:33:22.673Z"
+}

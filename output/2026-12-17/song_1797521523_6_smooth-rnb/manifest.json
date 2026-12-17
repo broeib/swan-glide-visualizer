@@ -1,0 +1,19 @@
+{
+  "title": "Smooth Glide (in Ab)",
+  "mood": "smooth-rnb",
+  "key": "Ab",
+  "bpm": 72,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Bbm9",
+    "Eb13",
+    "Abmaj9",
+    "F7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-17T15:32:34.506Z"
+}
