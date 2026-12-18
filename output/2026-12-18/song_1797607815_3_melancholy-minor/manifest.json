@@ -1,0 +1,22 @@
+{
+  "title": "Autumn Raindrops (in Eb)",
+  "mood": "melancholy-minor",
+  "key": "Eb",
+  "bpm": 65,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Ebm9",
+    "Ebmin-maj7",
+    "Ebm7",
+    "Abm9",
+    "Fm7b5",
+    "Bb7(b13)",
+    "Ebm11"
+  ],
+  "totalBeats": 20,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-18T15:30:59.945Z"
+}
