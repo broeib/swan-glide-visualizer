@@ -1,0 +1,21 @@
+{
+  "title": "Morning Silk (in G)",
+  "mood": "dreamy-major",
+  "key": "G",
+  "bpm": 64,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Gmaj9",
+    "Cmaj7(#11)",
+    "Bm9",
+    "Em9",
+    "Am9",
+    "D13"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-19T14:48:43.187Z"
+}
