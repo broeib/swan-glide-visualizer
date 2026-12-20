@@ -1,0 +1,19 @@
+{
+  "title": "After Hours Jazz (in Db)",
+  "mood": "spicy-altered",
+  "key": "Db",
+  "bpm": 66,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Dbmaj9",
+    "E7(#9)",
+    "Ebm9",
+    "D7(b13)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-20T15:04:47.737Z"
+}

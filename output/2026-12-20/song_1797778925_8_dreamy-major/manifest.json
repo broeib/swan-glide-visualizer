@@ -1,0 +1,21 @@
+{
+  "title": "Lydian Shimmer (in Ab)",
+  "mood": "dreamy-major",
+  "key": "Ab",
+  "bpm": 64,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Abmaj9",
+    "Dbmaj7(#11)",
+    "Cm9",
+    "Fm9",
+    "Bbm9",
+    "Eb13"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-20T15:03:08.047Z"
+}
