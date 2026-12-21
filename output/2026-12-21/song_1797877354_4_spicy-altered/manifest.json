@@ -1,0 +1,19 @@
+{
+  "title": "Tritone Whispers (in F)",
+  "mood": "spicy-altered",
+  "key": "F",
+  "bpm": 66,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Fmaj9",
+    "Ab7(#9)",
+    "Gm9",
+    "Gb7(b13)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-21T18:23:18.699Z"
+}

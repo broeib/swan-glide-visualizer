@@ -1,0 +1,22 @@
+{
+  "title": "Distant Blue (in C)",
+  "mood": "melancholy-minor",
+  "key": "C",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "dark",
+  "chordNames": [
+    "Cm9",
+    "Cmin-maj7",
+    "Cm7",
+    "Fm9",
+    "Dm7b5",
+    "G7(b13)",
+    "Cm11"
+  ],
+  "totalBeats": 20,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-21T18:21:28.129Z"
+}
