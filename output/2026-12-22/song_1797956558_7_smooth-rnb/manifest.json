@@ -1,0 +1,20 @@
+{
+  "title": "Late Night Call (in F)",
+  "mood": "smooth-rnb",
+  "key": "F",
+  "bpm": 73,
+  "instrument": "guitar",
+  "theme": "dark",
+  "chordNames": [
+    "Fmaj9",
+    "Bbm11",
+    "Eb13",
+    "Gm9",
+    "C7(b13)"
+  ],
+  "totalBeats": 18,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-22T16:23:22.027Z"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Shadows in Db (in Eb)",
+  "mood": "melancholy-minor",
+  "key": "Eb",
+  "bpm": 66,
+  "instrument": "guitar",
+  "theme": "dark",
+  "chordNames": [
+    "Ebm9",
+    "Bmaj7",
+    "Fm7b5",
+    "Bb7(b13)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-22T16:20:25.829Z"
+}

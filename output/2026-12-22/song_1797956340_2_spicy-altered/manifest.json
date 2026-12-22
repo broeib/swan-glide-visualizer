@@ -1,0 +1,19 @@
+{
+  "title": "Tritone Whispers (in G)",
+  "mood": "spicy-altered",
+  "key": "G",
+  "bpm": 66,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Gmaj9",
+    "A#7(#9)",
+    "Am9",
+    "G#7(b13)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-22T16:19:43.899Z"
+}

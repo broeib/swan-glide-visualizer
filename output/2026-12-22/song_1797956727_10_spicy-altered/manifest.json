@@ -1,0 +1,21 @@
+{
+  "title": "Altered Smoke (in Ab)",
+  "mood": "spicy-altered",
+  "key": "Ab",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Abmaj9",
+    "F7(#9)",
+    "Bbm9",
+    "Eb7(alt)",
+    "A7(b13)",
+    "Abmaj7(#11)"
+  ],
+  "totalBeats": 22,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-22T16:26:31.417Z"
+}
