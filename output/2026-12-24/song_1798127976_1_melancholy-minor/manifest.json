@@ -1,0 +1,21 @@
+{
+  "title": "Paper Lanterns (in Db)",
+  "mood": "melancholy-minor",
+  "key": "Db",
+  "bpm": 64,
+  "instrument": "guitar",
+  "theme": "pastel",
+  "chordNames": [
+    "Dbm11",
+    "Gbm9",
+    "B13",
+    "Emaj9",
+    "Ebm7b5",
+    "Ab7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-24T16:00:32.466Z"
+}
