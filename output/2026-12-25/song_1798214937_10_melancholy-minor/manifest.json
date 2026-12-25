@@ -1,0 +1,19 @@
+{
+  "title": "Distant Blue (in Ab)",
+  "mood": "melancholy-minor",
+  "key": "Ab",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "Abm9",
+    "Abmin-maj7",
+    "Abm7",
+    "Dbm9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-25T16:09:25.599Z"
+}
