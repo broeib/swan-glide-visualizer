@@ -1,0 +1,19 @@
+{
+  "title": "Silk & Honey (in Db)",
+  "mood": "smooth-rnb",
+  "key": "Db",
+  "bpm": 70,
+  "instrument": "piano",
+  "theme": "sunset",
+  "chordNames": [
+    "Dbmaj9",
+    "Gbm9",
+    "B13",
+    "Dbmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-26T15:30:45.754Z"
+}

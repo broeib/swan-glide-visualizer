@@ -1,0 +1,20 @@
+{
+  "title": "Smooth Glide (in G)",
+  "mood": "smooth-rnb",
+  "key": "G",
+  "bpm": 73,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Gmaj9",
+    "Cm11",
+    "F13",
+    "Am9",
+    "D7(b13)"
+  ],
+  "totalBeats": 18,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-26T15:24:51.595Z"
+}
