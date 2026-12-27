@@ -1,0 +1,19 @@
+{
+  "title": "Sunlit Waves (in Eb)",
+  "mood": "dreamy-major",
+  "key": "Eb",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Ebmaj9",
+    "Abmaj7(#11)",
+    "Gm7",
+    "Cm9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-27T15:52:30.654Z"
+}

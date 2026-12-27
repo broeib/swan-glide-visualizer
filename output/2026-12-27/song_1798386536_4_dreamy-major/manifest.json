@@ -1,0 +1,23 @@
+{
+  "title": "Golden Hour Glow (in Ab)",
+  "mood": "dreamy-major",
+  "key": "Ab",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Abmaj9",
+    "Bbm9",
+    "Cm7",
+    "Dbmaj7(#11)",
+    "Fm9",
+    "Eb13",
+    "Dbmaj9",
+    "Ab6/9"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-27T15:49:45.825Z"
+}

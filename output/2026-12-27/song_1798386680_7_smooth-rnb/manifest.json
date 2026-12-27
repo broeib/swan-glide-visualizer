@@ -1,0 +1,21 @@
+{
+  "title": "Smooth Glide (in Bb)",
+  "mood": "smooth-rnb",
+  "key": "Bb",
+  "bpm": 69,
+  "instrument": "guitar",
+  "theme": "sunset",
+  "chordNames": [
+    "Bbmaj9",
+    "Dbmaj9",
+    "Cm9",
+    "F13",
+    "Ebm9",
+    "Bbmaj9"
+  ],
+  "totalBeats": 20,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-27T15:51:58.749Z"
+}
