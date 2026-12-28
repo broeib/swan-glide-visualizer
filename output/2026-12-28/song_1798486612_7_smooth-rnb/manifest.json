@@ -1,0 +1,20 @@
+{
+  "title": "Sunday Sunset (in C)",
+  "mood": "smooth-rnb",
+  "key": "C",
+  "bpm": 73,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Cmaj9",
+    "Fm11",
+    "Bb13",
+    "Dm9",
+    "G7(b13)"
+  ],
+  "totalBeats": 18,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-28T19:37:22.163Z"
+}
