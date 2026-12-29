@@ -1,0 +1,19 @@
+{
+  "title": "Velvet Horizon (in C)",
+  "mood": "dreamy-major",
+  "key": "C",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "pastel",
+  "chordNames": [
+    "Cmaj9",
+    "Fmaj7(#11)",
+    "Em7",
+    "Am9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-29T16:56:27.003Z"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Neon Midnight (in Eb)",
+  "mood": "spicy-altered",
+  "key": "Eb",
+  "bpm": 70,
+  "instrument": "guitar",
+  "theme": "cream",
+  "chordNames": [
+    "Ebmaj9",
+    "Gb7(#9)",
+    "Fm9",
+    "Bb7(#9)",
+    "Gm9",
+    "C7(b13)",
+    "Fm9",
+    "E7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-29T16:52:37.642Z"
+}

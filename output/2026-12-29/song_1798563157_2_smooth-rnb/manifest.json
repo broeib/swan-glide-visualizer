@@ -1,0 +1,19 @@
+{
+  "title": "Slow Motion Love (in Bb)",
+  "mood": "smooth-rnb",
+  "key": "Bb",
+  "bpm": 72,
+  "instrument": "piano",
+  "theme": "lofi",
+  "chordNames": [
+    "Cm9",
+    "F13",
+    "Bbmaj9",
+    "G7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-29T16:53:03.568Z"
+}
