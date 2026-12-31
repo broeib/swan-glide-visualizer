@@ -1,0 +1,19 @@
+{
+  "title": "Slow Motion Love (in G)",
+  "mood": "smooth-rnb",
+  "key": "G",
+  "bpm": 72,
+  "instrument": "guitar",
+  "theme": "dark",
+  "chordNames": [
+    "Am9",
+    "D13",
+    "Gmaj9",
+    "E7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-31T16:51:54.515Z"
+}

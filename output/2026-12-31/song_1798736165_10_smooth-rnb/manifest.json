@@ -1,0 +1,19 @@
+{
+  "title": "Smooth Glide (in F)",
+  "mood": "smooth-rnb",
+  "key": "F",
+  "bpm": 70,
+  "instrument": "piano",
+  "theme": "sunset",
+  "chordNames": [
+    "Fmaj9",
+    "Bbm9",
+    "Eb13",
+    "Fmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2026-12-31T16:56:31.705Z"
+}
