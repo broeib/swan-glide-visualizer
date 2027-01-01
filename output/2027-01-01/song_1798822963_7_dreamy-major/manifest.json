@@ -1,0 +1,19 @@
+{
+  "title": "Lydian Shimmer (in Db)",
+  "mood": "dreamy-major",
+  "key": "Db",
+  "bpm": 68,
+  "instrument": "guitar",
+  "theme": "dark",
+  "chordNames": [
+    "Db6/9",
+    "Gbmaj7(#11)",
+    "Bmaj9",
+    "Dbmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2027-01-01T17:03:16.154Z"
+}

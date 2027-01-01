@@ -1,0 +1,19 @@
+{
+  "title": "Celestial Drift (in G)",
+  "mood": "dreamy-major",
+  "key": "G",
+  "bpm": 65,
+  "instrument": "piano",
+  "theme": "dark",
+  "chordNames": [
+    "Gmaj9",
+    "Cmaj7(#11)",
+    "Bm7",
+    "Em9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2027-01-01T16:59:57.760Z"
+}

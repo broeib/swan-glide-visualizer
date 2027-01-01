@@ -1,0 +1,20 @@
+{
+  "title": "Spicy Diminished (in Ab)",
+  "mood": "spicy-altered",
+  "key": "Ab",
+  "bpm": 68,
+  "instrument": "piano",
+  "theme": "sunset",
+  "chordNames": [
+    "Bbm9",
+    "A7(#9)",
+    "Abmaj9",
+    "F7(b13)",
+    "B7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2027-01-01T17:01:21.527Z"
+}
