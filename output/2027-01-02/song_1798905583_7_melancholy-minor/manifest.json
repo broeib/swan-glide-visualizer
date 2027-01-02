@@ -1,0 +1,21 @@
+{
+  "title": "Shadows in Db (in G)",
+  "mood": "melancholy-minor",
+  "key": "G",
+  "bpm": 64,
+  "instrument": "guitar",
+  "theme": "lofi",
+  "chordNames": [
+    "Gm11",
+    "Cm9",
+    "F13",
+    "A#maj9",
+    "Am7b5",
+    "D7(b13)"
+  ],
+  "totalBeats": 24,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2027-01-02T16:00:45.576Z"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Late Night Call (in Db)",
+  "mood": "smooth-rnb",
+  "key": "Db",
+  "bpm": 70,
+  "instrument": "guitar",
+  "theme": "pastel",
+  "chordNames": [
+    "Dbmaj9",
+    "Gbm9",
+    "B13",
+    "Dbmaj9"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2027-01-02T15:59:02.185Z"
+}

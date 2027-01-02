@@ -1,0 +1,19 @@
+{
+  "title": "Sunday Sunset (in Eb)",
+  "mood": "smooth-rnb",
+  "key": "Eb",
+  "bpm": 72,
+  "instrument": "piano",
+  "theme": "cream",
+  "chordNames": [
+    "Fm9",
+    "Bb13",
+    "Ebmaj9",
+    "C7(#9)"
+  ],
+  "totalBeats": 16,
+  "videoFile": "video.mp4",
+  "coverFile": "cover.jpg",
+  "captionFile": "caption.txt",
+  "createdAt": "2027-01-02T15:58:24.335Z"
+}
